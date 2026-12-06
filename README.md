@@ -1,6 +1,3 @@
-# Student-Marks-Calculator
-My First Python Project
-
 
 # Student Marks Calculator
 
